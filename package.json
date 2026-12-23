@@ -278,7 +278,7 @@
     "scheduler-builtin": "npm:scheduler@0.28.0-canary-172742b4-20260716",
     "scheduler-experimental-builtin": "npm:scheduler@0.0.0-experimental-172742b4-20260716",
     "seedrandom": "3.0.5",
-    "semver": "7.3.7",
+    "semver": "7.8.6",
     "serve-handler": "6.1.6",
     "shell-quote": "1.7.3",
     "strip-ansi": "6.0.0",
